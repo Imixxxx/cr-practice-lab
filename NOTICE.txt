@@ -1,0 +1,14 @@
+CR Practice Lab
+
+The battle simulation is crforge (https://github.com/voonhous/crforge), Copyright 2025-2026
+voonhous, licensed under the Apache License 2.0 (licenses/crforge-LICENSE.txt; its NOTICE is
+licenses/crforge-NOTICE.txt). It is compiled for the browser with TeaVM (https://teavm.org),
+whose runtime is also licensed under the Apache License 2.0. This app adds one method to crforge
+(Standard1v1Battle.placeDeployed, for starting scenarios with units already on the field).
+
+This app ships no game data. Each user builds the game tables on their own computer from the
+game's own files and imports them onto their device, where they stay.
+
+Clash Royale is a game created and published by Supercell Oy. "Clash Royale", "Supercell", and
+related names, characters, and imagery are trademarks of Supercell Oy. This is an independent,
+fan-made practice tool and is not affiliated with, endorsed by, or associated with Supercell.
